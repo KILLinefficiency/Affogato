@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+    --red:        #D20F39;
+    --blue:       #1E66F5;
+    --green:      #40A02B;
+    --peach:      #FE640B;
+    --yellow:     #DF8E18;
+    --mauve:      #8839EF;
+    --pink:       #EA76CB;
+    --sky:        #04A5E5;
+    --sapphire:   #209FB5;
+    --rosewater:  #DC8A78;
+    --flamingo:   #DD7878;
+    --surface:    #313244;
+    --background: #11111B;
+    --foreground: #FFFFFF;
+}
+
+html, body {
+    margin: 0px;
+    color: var(--foreground);
+    font-family: "Roboto", sans-serif;
+    background-color: var(--background);
+}
+
+button {
+    border: none;
+    color: white;
+    font-size: 1.25rem;
+    font-weight: bold;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    color: var(--foreground);
+    background-color: #40A02B;
+    background-color: var(--green);
+    font-family: "Roboto", sans-serif;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+input {
+    border: none;
+    outline: none;
+    font-size: 1.25rem;
+    border-radius: 5px;
+    color: var(--foreground);
+    padding: 10px 20px;
+    background-color: var(--surface);
+    margin: 3px;
+}
+
+input:focus {
+    border: 3px solid var(--mauve);
+    margin: 0px;
+}
+
+a {
+    font-size: 1.25rem;
+    color: var(--sky);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--sapphire);
+}
